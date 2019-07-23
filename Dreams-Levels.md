@@ -1,6 +1,6 @@
 **Tier 0**
-1 Intro level
-1 Conflict begins level
+1. Intro level
+1. Conflict begins level
 
 **Tier 1**
 * a
